@@ -1,5 +1,5 @@
 # Site
-repository: TheRijn/website
+repository: MarijnDoeve/website
 favicon: images/favicon.ico
 
 # Personal info
@@ -23,6 +23,10 @@ mastodon_instance: phpc.social
 # youtube_username: globalmtb
 
 about_profile_image: images/marijn.jpg
+
+# keeps link previews small; the photo is not a wide banner
+twitter:
+  card: summary
 
 # Output of languages.py, shown in both languages
 skills: "Android, Angular, AngularJS, Arduino, Bash, __C__, C#, C++, CakePHP, CSS, __Django__, __Docker__, ESP32, Flask, Git, Go, Haskell, Helm, HTML, Java, JavaScript, Jinja, Kubernetes, LaTeX, Linux, macOS, Nginx, pfSense, __PHP__, PostgreSQL, Prolog, __Python__, Sass, Scratch, SQL, __Swift__, SwiftUI, __Symfony__, Traefik, TypeScript , Ubuntu, UIKit, Unity, Vue.js"
