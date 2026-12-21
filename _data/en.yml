@@ -1,0 +1,89 @@
+# About Section
+about_title: About me
+about_content: | # this will include new lines to allow paragraphs
+  Hi! I'm Marijn, all-round nerd and backend developer at MyWheels. I've been working as a PHP developer
+  since August 2022, and still have a love for Python.
+
+content:
+  - title: Experience
+    layout: list
+    content:
+      - layout: left
+        title: MyWheels
+        sub_title: Backend Developer
+        caption: November 2024 - present
+        link: mywheels.nl
+
+      - layout: left
+        title: True B.V.
+        sub_title: Software Developer
+        caption: August 2022 - October 2024
+        link: true.nl
+        description: |
+          - Working on TrueCare and TrueAdmin in a team of 5
+          - Implementing new features from the scrum board
+          - Automating VMs, DNS, LE, invoicing, backups and more
+          - Fixing bugs reported in tickets from customers or colleagues
+          - Organising BBQs, LAN parties and Christmas parties with the party committee
+
+          _Techstack:_ PHP 5.5-8.3, Symfony 7, Kubernetes, Angular, CakePHP 2/3, MySQL
+
+      - layout: left
+        title: Minor Programmeren - University of Amsterdam
+        link: proglab.nl
+        sub_title: Teaching Assistant
+        caption: February 2017 - July 2022
+        description: |
+          -  Helping students learn to program with CS50
+          -  Teaching tutorials, grading code and giving feedback
+          -  Developing courses and teaching material
+          -  Tutor and first point of contact for students
+          -  Setting up laptops and writing manuals for students
+
+          _Techstack:_ C, Python, Django, Flask, numpy, Swift(UI), UIKit, Jekyll
+
+          - [Programmeren 1](https://studiegids.uva.nl/xmlpages/page/2021-2022/zoek-vak/vak/89535) & [2](https://studiegids.uva.nl/xmlpages/page/2021-2022/zoek-vak/vak/89536) - based on Harvard's CS50
+          - [Native App Studio](https://studiegids.uva.nl/xmlpages/page/2018-2019/zoek-vak/vak/63037) -  iOS and Android development
+          - [Web App Studio](https://studiegids.uva.nl/xmlpages/page/2019-2020/zoek-vak/vak/73624) - based on Harvard's CS50 Webprogramming with JavaScript and Python
+          - [Programmeerplatforms](https://studiegids.uva.nl/xmlpages/page/2021-2022/zoek-vak/vak/90366)
+          - [Programmeerproject](https://studiegids.uva.nl/xmlpages/page/2021-2022/zoek-vak/vak/90367)
+          - [Programmeertheorie](https://studiegids.uva.nl/xmlpages/page/2021-2022/zoek-vak/vak/89256)
+
+  - title: Education
+    layout: list
+    content:
+      - layout: top-middle
+        title: University of Amsterdam
+        sub_title: September 2016 - July 2022
+        caption: Computer Science
+
+      - layout: top-middle
+        title: Minor Programmeren - University of Amsterdam
+        sub_title: February 2016 - July 2016
+      - layout: top-middle
+        title: Hogeschool Leiden
+        sub_title: September 2012 - July 2016
+        caption: Chemistry
+
+  - title: Side projects
+    layout: list
+    content:
+      - layout: left
+        title: Homelab
+        description: |
+          A small cluster where I host a few applications for media, Minecraft and other side projects.
+          _Techstack:_ Proxmox, Ubuntu, Docker compose, Kubernetes, Talos, Traefik, Gitea, Portainer, Synology, UniFi
+
+      - layout: left
+        title: <b>via</b> IT committee
+        link: svia.nl
+        description: |
+          Development work on the study association's website and point-of-sale system.
+          _Techstack:_ Python, Flask, FastAPI, SQLAlchemy and Vue.js
+
+  - title: Languages and technologies
+    layout: text
+    content: |
+      A selection of the programming languages and frameworks I've worked with over the years.
+      I have the most experience with the items in __bold__
+    skills: true

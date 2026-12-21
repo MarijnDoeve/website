@@ -23,7 +23,7 @@ languages = [
     "Haskell",
     "Prolog",
     "Nginx",
-    "Treafik",
+    "Traefik",
     "Bash",
     "Go",
     "Scratch",
