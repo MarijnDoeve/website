@@ -70,10 +70,19 @@ content:
     layout: list
     content:
       - layout: left
+        title: Tijd voor de test
+        link: tijdvoordetest.nl
+        gh-repo: TijdVoorDeTest/TijdVoorDeTest
+        description: |
+          Open-source web application (AGPLv3) for playing your own game of Wie is de Mol? (The Mole). I built it after existing software fell short during weekends I organised, and now offer it free to anyone. Contestants take the test on their phone or laptop; hosts see the results straight away and run the elimination.
+
+          _Techstack:_ PHP 8.5, Symfony 8, TypeScript, Helm
+      - layout: left
         title: Homelab
         description: |
-          A small cluster where I host a few applications for media, Minecraft and other side projects.
-          _Techstack:_ Proxmox, Ubuntu, Docker compose, Kubernetes, Talos, Traefik, Gitea, Portainer, Synology, UniFi
+          Three-node Kubernetes cluster on Talos Linux, managed entirely through GitOps. It hosts my own Git server, files, photos and projects such as Tijd voor de test, with monitoring, backups and automated updates. I also run media services and Minecraft at home.
+
+          _Techstack:_ Kubernetes, Talos, GitOps, Argo CD, Helm, Traefik, Longhorn, PostgreSQL, Prometheus, Grafana, Loki, Renovate, Forgejo, Synology, UniFi
 
       - layout: left
         title: <b>via</b> IT committee

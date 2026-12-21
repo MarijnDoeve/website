@@ -11,6 +11,10 @@
         </a>
       {%- endif -%}
 
+      {%- if item.gh-repo -%}
+        <p><a href="https://github.com/{{ item.gh-repo }}" target="_blank" class="link"><i class="fab fa-github" aria-hidden="true"></i> {{ item.gh-repo }}</a></p>
+      {%- endif -%}
+
       <p class="no-print aditional-links">
         {% for link in item.additional_links %}
           {% include a.html href=link.url class="" %}
