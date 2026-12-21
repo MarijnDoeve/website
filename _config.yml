@@ -50,6 +50,7 @@ exclude:
   - "*.py"
   - Makefile
   - CLAUDE.md
+  - README.md
   - Gemfile
   - Gemfile.lock
   - CNAME
