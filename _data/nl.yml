@@ -108,10 +108,3 @@ content:
         description: |
           Developmentwerkzaamheden aan de website en het kassasysteem van de studievereniging.
           _Techstack:_ Python, Flask, FastAPI, SQLAlchemy en Vue.js
-
-  - title: Talen en technieken
-    layout: text
-    content: |
-      Een selectie van de programmeertalen en frameworks waar ik door de jaren heen mee
-      gewerkt heb. De meeste ervaring heb ik met de __dikgedrukte__ items
-    skills: true

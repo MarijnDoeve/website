@@ -108,10 +108,3 @@ content:
         description: |
           Development work on the study association's website and point-of-sale system.
           _Techstack:_ Python, Flask, FastAPI, SQLAlchemy and Vue.js
-
-  - title: Languages and technologies
-    layout: text
-    content: |
-      A selection of the programming languages and frameworks I've worked with over the years.
-      I have the most experience with the items in __bold__
-    skills: true

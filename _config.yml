@@ -28,9 +28,6 @@ about_profile_image: images/marijn.jpg
 twitter:
   card: summary
 
-# Shown in both languages, sorted by hand; __name__ is bold
-skills: "Android, Angular, AngularJS, Arduino, Bash, __C__, C#, C++, CakePHP, CSS, __Django__, __Docker__, ESP32, Flask, Git, Go, Haskell, Helm, HTML, Java, JavaScript, Jinja, Kubernetes, LaTeX, Linux, macOS, Nginx, pfSense, __PHP__, PostgreSQL, Prolog, __Python__, Sass, Scratch, SQL, __Swift__, SwiftUI, __Symfony__, Traefik, TypeScript, Ubuntu, UIKit, Unity, Vue.js"
-
 # Footer
 footer_show_references: false
 
