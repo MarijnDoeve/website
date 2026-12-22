@@ -22,6 +22,10 @@ content:
         caption: August 2022 - October 2024
         link: true.nl
         location: Amsterdam
+        cv_description: |
+          New features and bug fixes for TrueCare and TrueAdmin in a team of 5, and automation of VMs, DNS, invoicing, backups and more.
+
+          _Techstack:_ PHP, Symfony, Kubernetes, Angular, CakePHP, MySQL
         description: |
           - Working on TrueCare and TrueAdmin in a team of 5
           - Implementing new features from the scrum board
@@ -36,6 +40,10 @@ content:
         link: proglab.nl
         sub_title: Teaching Assistant
         caption: February 2017 - July 2022
+        cv_description: |
+          Teaching tutorials, supporting students, marking code and developing courses and teaching material.
+
+          _Techstack:_ C, Python, Django, Flask, Swift
         description: |
           -  Helping students learn to program with CS50
           -  Teaching tutorials, marking code and giving feedback
@@ -75,12 +83,20 @@ content:
         title: Tijd voor de test
         link: tijdvoordetest.nl
         gh-repo: TijdVoorDeTest/TijdVoorDeTest
+        cv_description: |
+          Open-source web application for playing your own game of Wie is de Mol? (The Mole).
+
+          _Techstack:_ PHP, Symfony, TypeScript, Helm
         description: |
           Open-source web application (AGPLv3) for playing your own game of Wie is de Mol? (The Mole). I built it after existing software fell short during weekends I organised, and now offer it free to anyone. Contestants take the test on their phone or laptop; hosts see the results straight away and run the elimination.
 
           _Techstack:_ PHP 8.5, Symfony 8, TypeScript, Helm
       - layout: left
         title: Homelab
+        cv_description: |
+          Kubernetes cluster on Talos Linux with GitOps, monitoring and backups.
+
+          _Techstack:_ Kubernetes, Talos, Argo CD, Helm, Traefik, PostgreSQL, Grafana
         description: |
           Three-node Kubernetes cluster on Talos Linux, managed entirely through GitOps. It hosts my own Git server, files, photos and projects such as Tijd voor de test, with monitoring, backups and automated updates. I also run media services and Minecraft at home.
 

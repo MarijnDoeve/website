@@ -31,7 +31,7 @@ def paragraphs(*parts)
 end
 
 def body(item)
-  paragraphs(tex(item['description']), links(item))
+  paragraphs(tex(item['cv_description'] || item['description']), links(item))
 end
 
 def entry(item)
