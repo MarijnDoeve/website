@@ -25,8 +25,13 @@ def links(item)
   urls.map { |u| "\\href{#{u}}{#{tex(u.delete_prefix('https://'))}}" }.join(' \\quad ')
 end
 
+# moderncv arguments may not contain blank lines
+def paragraphs(*parts)
+  parts.reject(&:empty?).join("\n\n").gsub(/\n\s*\n/) { "\\endgraf\\smallskip{}\n" }
+end
+
 def body(item)
-  [tex(item['description']), links(item)].reject(&:empty?).join("\n\n")
+  paragraphs(tex(item['description']), links(item))
 end
 
 def entry(item)

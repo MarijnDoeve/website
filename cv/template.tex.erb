@@ -26,10 +26,7 @@
 
 \section{<%= tex(section['title']) %>}
 <% if section['layout'] == 'text' -%>
-\cvitem{}{<%= tex(section['content']) %>
-<% if section['skills'] %>
-
-<%= tex(config['skills']) %><% end %>}
+\cvitem{}{<%= paragraphs(tex(section['content']), section['skills'] ? tex(config['skills']) : '') %>}
 <% else -%>
 <% section['content'].each do |item| -%>
 <%= entry(item) %>
