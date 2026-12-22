@@ -22,7 +22,7 @@ jobs:
         uses: TeX-Live/setup-texlive-action@eb78d21f41941476d9121e3a0abcab73265c876f # v4.1.1
         with:
           packages: >-
-            scheme-basic latexmk moderncv fontawesome5 academicons multirow arydshln
+            scheme-basic latexmk moderncv fontawesome6 academicons multirow arydshln
             colortbl microtype lm babel-dutch babel-english hyphen-dutch hyphen-english
       - name: Build site
         run: bundle exec jekyll build
