@@ -1,0 +1,39 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+\nopagenumbers{}
+\usepackage[scale=0.8]{geometry}
+\usepackage[<%= babel %>]{babel}
+\setlength{\hintscolumnwidth}{3.3cm}
+
+\name{<%= config['name'].split(' ', 2).join('}{') %>}
+\title{Curriculum Vitae}
+\email{<%= config['email'] %>}
+\homepage{marijndoeve.nl}
+<% if private_data['address'] -%>
+\address{<%= tex(private_data['address']) %>}{<%= tex(private_data['city']) %>}
+<% end -%>
+<% if private_data['phone'] -%>
+\phone[mobile]{<%= tex(private_data['phone']) %>}
+<% end -%>
+<% if private_data[lang] -%>
+\extrainfo{<%= tex(private_data[lang]) %>}
+<% end -%>
+
+\begin{document}
+\makecvtitle
+<% data['content'].each do |section| -%>
+
+\section{<%= tex(section['title']) %>}
+<% if section['layout'] == 'text' -%>
+\cvitem{}{<%= tex(section['content']) %>
+<% if section['skills'] %>
+
+<%= tex(config['skills']) %><% end %>}
+<% else -%>
+<% section['content'].each do |item| -%>
+<%= entry(item) %>
+<% end -%>
+<% end -%>
+<% end -%>
+\end{document}

@@ -98,3 +98,7 @@ _site/
 .jekyll-metadata
 
 .vscode/
+
+# CV: build output and personal details
+cv/build/
+cv/private.yml

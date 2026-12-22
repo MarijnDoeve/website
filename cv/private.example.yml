@@ -1,0 +1,6 @@
+# Copy to private.yml (ignored by git), then run: make cv-private
+address: Voorbeeldstraat 1
+city: 1234 AB Amsterdam
+phone: 06 12345678
+nl: Geboren op 1 januari 2000 te Haarlem
+en: Born on 1 January 2000 in Haarlem

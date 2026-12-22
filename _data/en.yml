@@ -1,3 +1,4 @@
+cv_label: Download CV (PDF)
 theme_credit: Theme based on
 # About Section
 about_title: About me
@@ -20,6 +21,7 @@ content:
         sub_title: Software Developer
         caption: August 2022 - October 2024
         link: true.nl
+        location: Amsterdam
         description: |
           - Working on TrueCare and TrueAdmin in a team of 5
           - Implementing new features from the scrum board
@@ -56,14 +58,14 @@ content:
       - layout: top-middle
         title: University of Amsterdam
         sub_title: September 2016 - July 2022
-        caption: Computer Science
+        caption: Computer Science (Bachelor's programme)
 
       - layout: top-middle
         title: Minor Programmeren - University of Amsterdam
         sub_title: February 2016 - July 2016
       - layout: top-middle
         title: Hogeschool Leiden
-        sub_title: September 2012 - July 2016
+        sub_title: September 2012 - January 2016
         caption: Chemistry
 
   - title: Side projects

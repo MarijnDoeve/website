@@ -123,6 +123,7 @@
           <p class="no-print"><a href="{{ p.url | relative_url }}" hreflang="{{ p.lang }}" lang="{{ p.lang }}">{{ p.language }}</a></p>
         {%- endif -%}
       {%- endfor -%}
+      <p class="no-print"><a href="{{ '/cv/marijn-doeve-cv-' | append: page.lang | append: '.pdf' | relative_url }}">{{ t.cv_label }}</a></p>
       {%- if site.phone -%}
         <p>
           {{ site.phone_title | default: "Phone" }}: {{ site.phone | escape }}

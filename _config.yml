@@ -51,6 +51,7 @@ exclude:
   - Makefile
   - CLAUDE.md
   - README.md
+  - cv
   - Gemfile
   - Gemfile.lock
   - CNAME
