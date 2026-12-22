@@ -1,11 +1,15 @@
 \documentclass[11pt,a4paper,sans]{moderncv}
 \moderncvstyle{classic}
 \moderncvcolor{blue}
+% moderncv 2.5 copies these before the colour scheme loads, so set them again
+\colorlet{bodyrulecolor}{color1}
+\colorlet{sectioncolor}{color1}
+\colorlet{subsectioncolor}{color1}
 \nopagenumbers{}
 \usepackage{lmodern} % scalable fonts, microtype fails without them
 \usepackage[scale=0.8]{geometry}
 \usepackage[<%= babel %>]{babel}
-\setlength{\hintscolumnwidth}{3.3cm}
+\setlength{\hintscolumnwidth}{3.6cm}
 
 \name{<%= config['name'].split(' ', 2).join('}{') %>}
 \title{Curriculum Vitae}
