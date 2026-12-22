@@ -1,8 +1,7 @@
 cv_label: Download CV (PDF)
 theme_credit: Theme based on
-# About Section
 about_title: About me
-about_content: | # this will include new lines to allow paragraphs
+about_content: |
   Hi! I'm Marijn, all-round nerd and backend developer at MyWheels. I've been working as a PHP developer
   since August 2022, and still have a love for Python.
 
@@ -40,10 +39,6 @@ content:
         link: proglab.nl
         sub_title: Teaching Assistant
         caption: February 2017 - July 2022
-        cv_description: |
-          Teaching tutorials, supporting students, marking code and developing courses and teaching material.
-
-          _Techstack:_ C, Python, Django, Flask, Swift
         description: |
           -  Helping students learn to program with CS50
           -  Teaching tutorials, marking code and giving feedback
@@ -90,7 +85,7 @@ content:
         description: |
           Open-source web application (AGPLv3) for playing your own game of Wie is de Mol? (The Mole). I built it after existing software fell short during weekends I organised, and now offer it free to anyone. Contestants take the test on their phone or laptop; hosts see the results straight away and run the elimination.
 
-          _Techstack:_ PHP 8.5, Symfony 8, TypeScript, Helm
+          _Techstack:_ PHP, Symfony, TypeScript, Helm
       - layout: left
         title: Homelab
         cv_description: |

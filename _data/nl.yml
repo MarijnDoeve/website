@@ -1,8 +1,7 @@
 cv_label: Download cv (pdf)
 theme_credit: Thema gebaseerd op
-# About Section
 about_title: Over mij
-about_content: | # this will include new lines to allow paragraphs
+about_content: |
   Hoi! Ik ben Marijn all-round nerd en backend developer bij MyWheels. Sinds augustus 2022 werkzaam
   als PHP-developer met nog altijd een liefde voor Python.
 
@@ -40,10 +39,6 @@ content:
         link: proglab.nl
         sub_title: Student-assistent
         caption: februari 2017 - juli 2022
-        cv_description: |
-          Werkgroepen geven, studenten begeleiden, code beoordelen en vakken en lesmateriaal ontwikkelen.
-
-          _Techstack:_ C, Python, Django, Flask, Swift
         description: |
           -  Studenten helpen bij het leren programmeren met CS50
           -  Geven van werkgroepen en beoordelen van code en voorzien van feedback
@@ -90,7 +85,7 @@ content:
         description: |
           Open-source webapplicatie (AGPLv3) om zelf Wie is de Mol? te spelen. Ik heb deze ontwikkeld nadat bestaande software tijdens eigen weekenden tekortschoot, en bied hem nu gratis aan voor iedereen. Kandidaten maken de test op hun telefoon of laptop; beheerders zien direct de uitslag en voeren de eliminatie uit.
 
-          _Techstack:_ PHP 8.5, Symfony 8, TypeScript, Helm
+          _Techstack:_ PHP, Symfony, TypeScript, Helm
       - layout: left
         title: Homelab
         cv_description: |
