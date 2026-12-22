@@ -18,10 +18,12 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           bundler-cache: true
-      - name: Install TeX
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends latexmk lmodern texlive-latex-extra texlive-publishers texlive-fonts-extra texlive-lang-european texlive-lang-english
+      - name: Install TeX (only what the CV needs, cached between runs)
+        uses: teatimeguest/setup-texlive-action@ # {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+        with:
+          packages: >-
+            scheme-basic latexmk moderncv fontawesome5 academicons multirow arydshln
+            colortbl microtype lm babel-dutch babel-english hyphen-dutch hyphen-english
       - name: Build site
         run: bundle exec jekyll build
         env:
