@@ -19,7 +19,7 @@ jobs:
         with:
           bundler-cache: true
       - name: Install TeX (only what the CV needs, cached between runs)
-        uses: teatimeguest/setup-texlive-action@ # {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+        uses: TeX-Live/setup-texlive-action@eb78d21f41941476d9121e3a0abcab73265c876f # v4.1.1
         with:
           packages: >-
             scheme-basic latexmk moderncv fontawesome5 academicons multirow arydshln
