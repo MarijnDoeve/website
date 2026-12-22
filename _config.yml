@@ -52,6 +52,7 @@ exclude:
   - CLAUDE.md
   - README.md
   - cv
+  - vendor
   - Gemfile
   - Gemfile.lock
   - CNAME
