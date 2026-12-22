@@ -30,5 +30,12 @@
 <% data['content'].each do |section| -%>
 
 \section{<%= tex(section['title']) %>}
-X<% end -%>
+<% if section['layout'] == 'text' -%>
+\cvitem{}{<%= paragraphs(tex(section['content'])) %>}
+<% else -%>
+<% section['content'].each do |item| -%>
+<%= entry(item) %>
+<% end -%>
+<% end -%>
+<% end -%>
 \end{document}
