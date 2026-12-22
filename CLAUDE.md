@@ -22,7 +22,7 @@ There are no tests or linter.
 
 ## CV
 
-`cv/build.rb` turns `_data/{nl,en}.yml` and `_config.yml` into LaTeX (`cv/template.tex.erb`, moderncv), so the site and CV share their text. Entry type follows the data: `layout: top-middle` is education (`sub_title` is the dates), an item with a `caption` is a job, anything else a project. `location` is only used by the CV. Both repo and public PDF must stay free of address, phone and birth date.
+`cv/build.rb` turns `_data/{nl,en}.yml` and `_config.yml` into LaTeX (`cv/template.tex.erb`, moderncv), so the site and CV share their text. Entry type follows the data: `layout: top-middle` is education (`sub_title` is the dates), an item with a `caption` is a job, anything else a project. `location` and `cv_description` (a shorter text that replaces `description` in the PDF) are only used by the CV. Both repo and public PDF must stay free of address, phone and birth date.
 
 ## Deployment
 

@@ -22,6 +22,10 @@ content:
         caption: augustus 2022 - oktober 2024
         link: true.nl
         location: Amsterdam
+        cv_description: |
+          Nieuwe functies en bugfixes voor TrueCare en TrueAdmin in een team van 5, en automatisering van o.a. VM's, DNS, facturatie en back-ups.
+
+          _Techstack:_ PHP, Symfony, Kubernetes, Angular, CakePHP, MySQL
         description: |
           - In een team van 5 werken aan TrueCare en TrueAdmin
           - Het implementeren van nieuwe functies vanuit het scrumboard
@@ -36,6 +40,10 @@ content:
         link: proglab.nl
         sub_title: Student-assistent
         caption: februari 2017 - juli 2022
+        cv_description: |
+          Werkgroepen geven, studenten begeleiden, code beoordelen en vakken en lesmateriaal ontwikkelen.
+
+          _Techstack:_ C, Python, Django, Flask, Swift
         description: |
           -  Studenten helpen bij het leren programmeren met CS50
           -  Geven van werkgroepen en beoordelen van code en voorzien van feedback
@@ -75,12 +83,20 @@ content:
         title: Tijd voor de test
         link: tijdvoordetest.nl
         gh-repo: TijdVoorDeTest/TijdVoorDeTest
+        cv_description: |
+          Open-source webapplicatie om zelf Wie is de Mol? te spelen.
+
+          _Techstack:_ PHP, Symfony, TypeScript, Helm
         description: |
           Open-source webapplicatie (AGPLv3) om zelf Wie is de Mol? te spelen. Ik heb deze ontwikkeld nadat bestaande software tijdens eigen weekenden tekortschoot, en bied hem nu gratis aan voor iedereen. Kandidaten maken de test op hun telefoon of laptop; beheerders zien direct de uitslag en voeren de eliminatie uit.
 
           _Techstack:_ PHP 8.5, Symfony 8, TypeScript, Helm
       - layout: left
         title: Homelab
+        cv_description: |
+          Kubernetescluster op Talos Linux met GitOps, monitoring en back-ups.
+
+          _Techstack:_ Kubernetes, Talos, Argo CD, Helm, Traefik, PostgreSQL, Grafana
         description: |
           Kubernetescluster van drie nodes op Talos Linux, volledig beheerd via GitOps. Ik host er onder andere mijn eigen Git, bestanden, foto's en projecten zoals Tijd voor de test, met monitoring, back-ups en geautomatiseerde updates. Daarnaast draaien er thuis nog mediadiensten en Minecraft.
 
